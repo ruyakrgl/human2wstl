@@ -1,0 +1,29 @@
+# Production dependencies for wstlgp project
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+numpy>=1.21.0
+gurobipy>=12.0.0,<13.0.0
+matplotlib>=3.5.0
+scipy>=1.7.0
+networkx>=2.6.0
+
+# F1 experiment dependencies (only required for experiments/formula1/)
+fastf1>=3.0.0
+
+# --------------------------------------------------------------------------
+# PyTeLo (temporal logic parsing — not on PyPI, not tracked in this repo)
+# --------------------------------------------------------------------------
+# Clone from https://github.com/etonello/pytelo and place it as ./pytelo/
+# Then add to your Python path before running anything:
+#   export PYTHONPATH=./pytelo:$PYTHONPATH
+# (This is also required for pywstl to resolve its pytelo dependency.)
+
+# --------------------------------------------------------------------------
+# PyWSTL (core WSTL library — not on PyPI yet)
+# --------------------------------------------------------------------------
+# Install from GitHub:
+#   pip install git+https://github.com/ruyakrgl/pywstl.git
+# Or from a local clone:
+#   pip install -e /path/to/pywstl
+# When published to PyPI: pywstl>=1.0.0
